@@ -1,0 +1,812 @@
+{
+  "apple_pie": {
+    "ingredients": ["apples", "flour", "sugar", "butter", "cinnamon"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 300
+  },
+  "baby_back_ribs": {
+    "ingredients": ["pork ribs", "bbq sauce", "salt", "pepper", "garlic"],
+    "tags": ["omnivore"],
+    "calories": 450
+  },
+  "baklava": {
+    "ingredients": ["phyllo dough", "nuts", "butter", "sugar", "honey"],
+    "tags": ["vegetarian", "contains_gluten", "contains_nuts", "contains_dairy"],
+    "calories": 350
+  },
+  "beef_carpaccio": {
+    "ingredients": ["beef tenderloin", "olive oil", "lemon juice", "parmesan", "arugula"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 280
+  },
+  "beef_tartare": {
+    "ingredients": ["beef", "egg yolk", "onion", "capers", "parsley"],
+    "tags": ["omnivore", "contains_eggs"],
+    "calories": 320
+  },
+  "beet_salad": {
+    "ingredients": ["beets", "goat cheese", "walnuts", "arugula", "balsamic vinegar"],
+    "tags": ["vegetarian", "contains_dairy", "contains_nuts"],
+    "calories": 220
+  },
+  "beignets": {
+    "ingredients": ["flour", "sugar", "yeast", "eggs", "powdered sugar"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs"],
+    "calories": 280
+  },
+  "bibimbap": {
+    "ingredients": ["rice", "beef", "vegetables", "egg", "gochujang"],
+    "tags": ["omnivore", "contains_eggs"],
+    "calories": 380
+  },
+  "bread_pudding": {
+    "ingredients": ["bread", "milk", "eggs", "sugar", "raisins"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 320
+  },
+  "breakfast_burrito": {
+    "ingredients": ["tortilla", "eggs", "bacon", "cheese", "salsa"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 420
+  },
+  "bruschetta": {
+    "ingredients": ["bread", "tomatoes", "garlic", "basil", "olive oil"],
+    "tags": ["vegetarian", "contains_gluten"],
+    "calories": 180
+  },
+  "caesar_salad": {
+    "ingredients": ["romaine lettuce", "croutons", "parmesan", "caesar dressing"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 250
+  },
+  "cannoli": {
+    "ingredients": ["ricotta", "sugar", "chocolate chips", "pastry shell"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 310
+  },
+  "caprese_salad": {
+    "ingredients": ["tomato", "mozzarella", "basil", "olive oil"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 200
+  },
+  "carrot_cake": {
+    "ingredients": ["carrots", "flour", "sugar", "eggs", "cream cheese"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 340
+  },
+  "ceviche": {
+    "ingredients": ["fish", "lime juice", "onion", "cilantro", "tomato"],
+    "tags": ["pescatarian", "contains_fish"],
+    "calories": 190
+  },
+  "cheese_plate": {
+    "ingredients": ["cheese assortment", "grapes", "crackers", "nuts"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_nuts"],
+    "calories": 320
+  },
+  "cheesecake": {
+    "ingredients": ["cream cheese", "sugar", "eggs", "graham cracker crust"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 380
+  },
+  "chicken_curry": {
+    "ingredients": ["chicken", "curry paste", "coconut milk", "onion", "garlic"],
+    "tags": ["omnivore"],
+    "calories": 360
+  },
+  "chicken_quesadilla": {
+    "ingredients": ["tortilla", "chicken", "cheese", "bell peppers", "onion"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+    "calories": 420
+  },
+  "chicken_wings": {
+    "ingredients": ["chicken wings", "hot sauce", "butter", "garlic", "blue cheese"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 410
+  },
+  "chocolate_cake": {
+    "ingredients": ["flour", "cocoa powder", "sugar", "eggs", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 350
+  },
+  "chocolate_mousse": {
+    "ingredients": ["chocolate", "cream", "eggs", "sugar"],
+    "tags": ["vegetarian", "contains_dairy", "contains_eggs"],
+    "calories": 320
+  },
+  "churros": {
+    "ingredients": ["flour", "water", "butter", "sugar", "cinnamon"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 290
+  },
+  "clam_chowder": {
+    "ingredients": ["clams", "potatoes", "cream", "bacon", "onion"],
+    "tags": ["pescatarian", "contains_dairy", "contains_shellfish"],
+    "calories": 280
+  },
+  "club_sandwich": {
+    "ingredients": ["bread", "turkey", "bacon", "lettuce", "tomato", "mayo"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs"],
+    "calories": 450
+  },
+  "crab_cakes": {
+    "ingredients": ["crab meat", "breadcrumbs", "egg", "mayonnaise", "mustard"],
+    "tags": ["pescatarian", "contains_gluten", "contains_eggs", "contains_shellfish"],
+    "calories": 310
+  },
+  "creme_brulee": {
+    "ingredients": ["cream", "egg yolks", "sugar", "vanilla"],
+    "tags": ["vegetarian", "contains_dairy", "contains_eggs"],
+    "calories": 340
+  },
+  "croque_madame": {
+    "ingredients": ["bread", "ham", "cheese", "bechamel", "egg"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 480
+  },
+  "cup_cakes": {
+    "ingredients": ["flour", "sugar", "eggs", "butter", "frosting"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 310
+  },
+  "deviled_eggs": {
+    "ingredients": ["eggs", "mayonnaise", "mustard", "paprika"],
+    "tags": ["vegetarian", "contains_eggs"],
+    "calories": 180
+  },
+  "donuts": {
+    "ingredients": ["flour", "sugar", "yeast", "eggs", "glaze"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs"],
+    "calories": 290
+  },
+  "dumplings": {
+    "ingredients": ["flour", "pork", "cabbage", "ginger", "soy sauce"],
+    "tags": ["omnivore", "contains_gluten", "contains_soy"],
+    "calories": 260
+  },
+  "edamame": {
+    "ingredients": ["soybeans", "salt"],
+    "tags": ["vegan", "contains_soy"],
+    "calories": 120
+  },
+  "eggs_benedict": {
+    "ingredients": ["english muffin", "ham", "poached eggs", "hollandaise sauce"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 450
+  },
+  "escargots": {
+    "ingredients": ["snails", "butter", "garlic", "parsley"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 220
+  },
+  "falafel": {
+    "ingredients": ["chickpeas", "herbs", "spices", "garlic"],
+    "tags": ["vegan"],
+    "calories": 210
+  },
+  "filet_mignon": {
+    "ingredients": ["beef tenderloin", "salt", "pepper", "butter", "thyme"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 380
+  },
+  "fish_and_chips": {
+    "ingredients": ["fish", "batter", "potatoes", "oil", "tartar sauce"],
+    "tags": ["pescatarian", "contains_gluten", "contains_fish", "contains_eggs"],
+    "calories": 420
+  },
+  "foie_gras": {
+    "ingredients": ["duck liver", "salt", "pepper"],
+    "tags": ["omnivore"],
+    "calories": 460
+  },
+  "french_fries": {
+    "ingredients": ["potatoes", "oil", "salt"],
+    "tags": ["vegan"],
+    "calories": 320
+  },
+  "french_onion_soup": {
+    "ingredients": ["onions", "beef broth", "bread", "gruyere cheese"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 280
+  },
+  "french_toast": {
+    "ingredients": ["bread", "eggs", "milk", "butter", "maple syrup"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 330
+  },
+  "fried_calamari": {
+    "ingredients": ["squid", "flour", "oil", "lemon", "marinara sauce"],
+    "tags": ["pescatarian", "contains_gluten", "contains_shellfish"],
+    "calories": 290
+  },
+  "fried_rice": {
+    "ingredients": ["rice", "eggs", "vegetables", "soy sauce", "meat"],
+    "tags": ["omnivore", "contains_eggs", "contains_soy"],
+    "calories": 340
+  },
+  "frozen_yogurt": {
+    "ingredients": ["yogurt", "sugar", "flavorings"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 150
+  },
+  "garlic_bread": {
+    "ingredients": ["bread", "garlic", "butter", "parsley"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 270
+  },
+  "gnocchi": {
+    "ingredients": ["potatoes", "flour", "egg", "salt"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs"],
+    "calories": 230
+  },
+  "greek_salad": {
+    "ingredients": ["tomatoes", "cucumber", "feta", "olives", "onion"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 210
+  },
+  "grilled_cheese_sandwich": {
+    "ingredients": ["bread", "cheese", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 350
+  },
+  "grilled_salmon": {
+    "ingredients": ["salmon", "lemon", "dill", "olive oil", "salt"],
+    "tags": ["pescatarian", "contains_fish"],
+    "calories": 290
+  },
+  "guacamole": {
+    "ingredients": ["avocado", "lime", "onion", "cilantro", "tomato"],
+    "tags": ["vegan"],
+    "calories": 160
+  },
+  "gyoza": {
+    "ingredients": ["pork", "cabbage", "ginger", "garlic", "wrappers"],
+    "tags": ["omnivore", "contains_gluten", "contains_soy"],
+    "calories": 250
+  },
+  "hamburger": {
+    "ingredients": ["beef patty", "bun", "lettuce", "tomato", "onion", "cheese"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+    "calories": 520
+  },
+  "hot_and_sour_soup": {
+    "ingredients": ["tofu", "mushrooms", "bamboo shoots", "vinegar", "pepper"],
+    "tags": ["vegan", "contains_soy"],
+    "calories": 140
+  },
+  "hot_dog": {
+    "ingredients": ["sausage", "bun", "mustard", "ketchup", "relish"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 310
+  },
+  "huevos_rancheros": {
+    "ingredients": ["tortillas", "eggs", "salsa", "beans", "cheese"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 380
+  },
+  "hummus": {
+    "ingredients": ["chickpeas", "tahini", "lemon juice", "garlic", "olive oil"],
+    "tags": ["vegan", "contains_nuts"],
+    "calories": 170
+  },
+  "ice_cream": {
+    "ingredients": ["cream", "sugar", "vanilla", "flavorings"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 210
+  },
+  "lasagna": {
+    "ingredients": ["pasta sheets", "beef", "tomato sauce", "ricotta", "mozzarella"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+    "calories": 480
+  },
+  "lobster_bisque": {
+    "ingredients": ["lobster", "cream", "brandy", "onion", "butter"],
+    "tags": ["pescatarian", "contains_dairy", "contains_shellfish"],
+    "calories": 320
+  },
+  "lobster_roll_sandwich": {
+    "ingredients": ["lobster", "mayonnaise", "celery", "lemon", "buttered roll"],
+    "tags": ["pescatarian", "contains_gluten", "contains_shellfish"],
+    "calories": 380
+  },
+  "macaroni_and_cheese": {
+    "ingredients": ["macaroni", "cheese", "milk", "butter", "flour"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 410
+  },
+  "macarons": {
+    "ingredients": ["almond flour", "sugar", "egg whites", "food coloring", "filling"],
+    "tags": ["vegetarian", "contains_nuts", "contains_eggs"],
+    "calories": 280
+  },
+  "miso_soup": {
+    "ingredients": ["miso paste", "tofu", "seaweed", "green onions"],
+    "tags": ["vegan", "contains_soy"],
+    "calories": 110
+  },
+  "mussels": {
+    "ingredients": ["mussels", "white wine", "garlic", "butter", "parsley"],
+    "tags": ["pescatarian", "contains_dairy", "contains_shellfish"],
+    "calories": 240
+  },
+  "nachos": {
+    "ingredients": ["tortilla chips", "cheese", "jalapenos", "salsa", "guacamole"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 390
+  },
+  "omelette": {
+    "ingredients": ["eggs", "butter", "cheese", "vegetables", "herbs"],
+    "tags": ["vegetarian", "contains_eggs", "contains_dairy"],
+    "calories": 290
+  },
+  "onion_rings": {
+    "ingredients": ["onions", "batter", "flour", "oil", "salt"],
+    "tags": ["vegetarian", "contains_gluten"],
+    "calories": 330
+  },
+  "oysters": {
+    "ingredients": ["oysters", "lemon", "mignonette sauce"],
+    "tags": ["pescatarian", "contains_shellfish"],
+    "calories": 180
+  },
+  "pad_thai": {
+    "ingredients": ["rice noodles", "shrimp", "tofu", "bean sprouts", "peanuts"],
+    "tags": ["pescatarian", "contains_soy", "contains_shellfish", "contains_nuts"],
+    "calories": 370
+  },
+  "paella": {
+    "ingredients": ["rice", "saffron", "seafood", "chicken", "vegetables"],
+    "tags": ["pescatarian", "contains_shellfish"],
+    "calories": 420
+  },
+  "pancakes": {
+    "ingredients": ["flour", "milk", "eggs", "butter", "syrup"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 310
+  },
+  "panna_cotta": {
+    "ingredients": ["cream", "sugar", "gelatin", "vanilla"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 290
+  },
+  "peking_duck": {
+    "ingredients": ["duck", "hoisin sauce", "pancakes", "cucumber", "scallions"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 440
+  },
+  "pho": {
+    "ingredients": ["beef broth", "rice noodles", "beef", "herbs", "bean sprouts"],
+    "tags": ["omnivore"],
+    "calories": 360
+  },
+  "pizza": {
+    "ingredients": ["dough", "tomato sauce", "mozzarella", "toppings"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 320
+  },
+  "pork_chop": {
+    "ingredients": ["pork chop", "salt", "pepper", "herbs", "butter"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 390
+  },
+  "poutine": {
+    "ingredients": ["french fries", "cheese curds", "gravy"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 520
+  },
+  "prime_rib": {
+    "ingredients": ["beef rib", "salt", "pepper", "herbs", "garlic"],
+    "tags": ["omnivore"],
+    "calories": 480
+  },
+  "pulled_pork_sandwich": {
+    "ingredients": ["pork shoulder", "bbq sauce", "bun", "coleslaw"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 470
+  },
+  "ramen": {
+    "ingredients": ["noodles", "broth", "pork", "egg", "vegetables"],
+    "tags": ["omnivore", "contains_eggs", "contains_soy"],
+    "calories": 410
+  },
+  "ravioli": {
+    "ingredients": ["pasta", "ricotta", "spinach", "tomato sauce", "parmesan"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 320
+  },
+  "red_velvet_cake": {
+    "ingredients": ["flour", "cocoa", "buttermilk", "red food coloring", "cream cheese"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 360
+  },
+  "risotto": {
+    "ingredients": ["arborio rice", "broth", "parmesan", "wine", "butter"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 340
+  },
+  "samosa": {
+    "ingredients": ["potatoes", "peas", "spices", "pastry", "oil"],
+    "tags": ["vegetarian", "contains_gluten"],
+    "calories": 260
+  },
+  "sashimi": {
+    "ingredients": ["raw fish", "soy sauce", "wasabi", "ginger"],
+    "tags": ["pescatarian", "contains_fish", "contains_soy"],
+    "calories": 230
+  },
+  "scallops": {
+    "ingredients": ["scallops", "butter", "garlic", "lemon", "parsley"],
+    "tags": ["pescatarian", "contains_dairy", "contains_shellfish"],
+    "calories": 210
+  },
+  "seaweed_salad": {
+    "ingredients": ["seaweed", "sesame oil", "soy sauce", "sesame seeds"],
+    "tags": ["vegan", "contains_soy"],
+    "calories": 120
+  },
+  "shrimp_and_grits": {
+    "ingredients": ["shrimp", "grits", "bacon", "cheese", "green onions"],
+    "tags": ["pescatarian", "contains_dairy", "contains_shellfish"],
+    "calories": 380
+  },
+  "spaghetti_bolognese": {
+    "ingredients": ["spaghetti", "ground beef", "tomato sauce", "onion", "carrot"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 420
+  },
+  "spaghetti_carbonara": {
+    "ingredients": ["spaghetti", "eggs", "pancetta", "parmesan", "black pepper"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 450
+  },
+  "spring_rolls": {
+    "ingredients": ["rice paper", "shrimp", "herbs", "vermicelli", "dipping sauce"],
+    "tags": ["pescatarian", "contains_shellfish", "contains_soy"],
+    "calories": 220
+  },
+  "steak": {
+    "ingredients": ["beef steak", "salt", "pepper", "butter", "thyme"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 410
+  },
+  "strawberry_shortcake": {
+    "ingredients": ["strawberries", "shortcake", "whipped cream", "sugar"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 290
+  },
+  "sushi": {
+    "ingredients": ["rice", "raw fish", "seaweed", "soy sauce", "wasabi"],
+    "tags": ["pescatarian", "contains_fish", "contains_soy"],
+    "calories": 280
+  },
+  "tacos": {
+    "ingredients": ["tortilla", "ground beef", "lettuce", "cheese", "salsa"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+    "calories": 340
+  },
+  "takoyaki": {
+    "ingredients": ["batter", "octopus", "green onion", "ginger", "sauce"],
+    "tags": ["pescatarian", "contains_gluten", "contains_shellfish", "contains_eggs"],
+    "calories": 270
+  },
+  "tiramisu": {
+    "ingredients": ["ladyfingers", "mascarpone", "coffee", "cocoa", "eggs"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 330
+  },
+  "tuna_tartare": {
+    "ingredients": ["tuna", "avocado", "soy sauce", "sesame oil", "ginger"],
+    "tags": ["pescatarian", "contains_fish", "contains_soy"],
+    "calories": 240
+  },
+  "waffles": {
+    "ingredients": ["flour", "eggs", "milk", "butter", "syrup"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 320
+  },
+  "borscht": {
+    "ingredients": ["beets", "cabbage", "potatoes", "carrots", "sour cream"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 180
+  },
+  "ratatouille": {
+    "ingredients": ["eggplant", "zucchini", "bell peppers", "tomatoes", "onion"],
+    "tags": ["vegan"],
+    "calories": 150
+  },
+  "beef_bourguignon": {
+    "ingredients": ["beef", "red wine", "bacon", "mushrooms", "onions"],
+    "tags": ["omnivore"],
+    "calories": 420
+  },
+  "coq_au_vin": {
+    "ingredients": ["chicken", "red wine", "mushrooms", "bacon", "onions"],
+    "tags": ["omnivore"],
+    "calories": 380
+  },
+  "quiche_lorraine": {
+    "ingredients": ["pastry crust", "eggs", "cream", "bacon", "cheese"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 410
+  },
+  "cassoulet": {
+    "ingredients": ["white beans", "sausage", "duck", "pork", "tomatoes"],
+    "tags": ["omnivore"],
+    "calories": 480
+  },
+  "tartiflette": {
+    "ingredients": ["potatoes", "reblochon cheese", "bacon", "onions", "white wine"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 520
+  },
+  "goulash": {
+    "ingredients": ["beef", "paprika", "onions", "tomatoes", "potatoes"],
+    "tags": ["omnivore"],
+    "calories": 390
+  },
+  "sauerbraten": {
+    "ingredients": ["beef", "vinegar", "gingerbread", "raisins", "red cabbage"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 430
+  },
+  "wiener_schnitzel": {
+    "ingredients": ["veal", "flour", "eggs", "breadcrumbs", "lemon"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs"],
+    "calories": 380
+  },
+  "spaetzle": {
+    "ingredients": ["flour", "eggs", "milk", "butter", "cheese"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 340
+  },
+  "pretzels": {
+    "ingredients": ["flour", "yeast", "water", "salt", "baking soda"],
+    "tags": ["vegan", "contains_gluten"],
+    "calories": 230
+  },
+  "black_forest_cake": {
+    "ingredients": ["chocolate cake", "cherries", "whipped cream", "kirsch"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 370
+  },
+  "pierogi": {
+    "ingredients": ["dough", "potatoes", "cheese", "onions", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 290
+  },
+  "bigos": {
+    "ingredients": ["sauerkraut", "meat", "sausage", "mushrooms", "prunes"],
+    "tags": ["omnivore"],
+    "calories": 340
+  },
+  "pelmeni": {
+    "ingredients": ["dough", "ground meat", "onions", "sour cream", "butter"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+    "calories": 310
+  },
+  "shashlik": {
+    "ingredients": ["marinated meat", "onions", "bell peppers", "spices"],
+    "tags": ["omnivore"],
+    "calories": 320
+  },
+  "moussaka": {
+    "ingredients": ["eggplant", "ground lamb", "tomato sauce", "béchamel"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 380
+  },
+  "tzatziki": {
+    "ingredients": ["yogurt", "cucumber", "garlic", "dill", "olive oil"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 140
+  },
+  "spanakopita": {
+    "ingredients": ["phyllo dough", "spinach", "feta", "onions", "eggs"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 270
+  },
+  "baklava_cheesecake": {
+    "ingredients": ["phyllo dough", "cream cheese", "honey", "nuts", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_nuts"],
+    "calories": 420
+  },
+  "biryani": {
+    "ingredients": ["rice", "chicken", "yogurt", "spices", "saffron"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 440
+  },
+  "butter_chicken": {
+    "ingredients": ["chicken", "butter", "tomato sauce", "cream", "spices"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 390
+  },
+  "tandoori_chicken": {
+    "ingredients": ["chicken", "yogurt", "spices", "lemon", "garlic"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 320
+  },
+  "chicken_tikka_masala": {
+    "ingredients": ["chicken", "yogurt", "tomato sauce", "cream", "spices"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 380
+  },
+  "palak_paneer": {
+    "ingredients": ["spinach", "paneer", "onions", "garlic", "spices"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 290
+  },
+  "naan": {
+    "ingredients": ["flour", "yogurt", "yeast", "garlic", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 280
+  },
+  "kung_pao_chicken": {
+    "ingredients": ["chicken", "peanuts", "chili peppers", "soy sauce", "vinegar"],
+    "tags": ["omnivore", "contains_nuts", "contains_soy"],
+    "calories": 340
+  },
+  "mapo_tofu": {
+    "ingredients": ["tofu", "ground pork", "chili bean paste", "soy sauce", "ginger"],
+    "tags": ["omnivore", "contains_soy"],
+    "calories": 270
+  },
+  "peking_chicken": {
+    "ingredients": ["chicken", "hoisin sauce", "pancakes", "cucumber", "scallions"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 370
+  },
+  "hot_pot": {
+    "ingredients": ["broth", "thinly sliced meat", "vegetables", "tofu", "noodles"],
+    "tags": ["omnivore", "contains_soy"],
+    "calories": 320
+  },
+  "kimchi": {
+    "ingredients": ["napa cabbage", "radish", "garlic", "ginger", "chili powder"],
+    "tags": ["vegan"],
+    "calories": 40
+  },
+  "bibimbap_bowl": {
+    "ingredients": ["rice", "beef", "vegetables", "egg", "gochujang", "sesame oil"],
+    "tags": ["omnivore", "contains_eggs"],
+    "calories": 420
+  },
+  "bulgogi": {
+    "ingredients": ["beef", "soy sauce", "sugar", "garlic", "sesame oil"],
+    "tags": ["omnivore", "contains_soy"],
+    "calories": 280
+  },
+  "japchae": {
+    "ingredients": ["sweet potato noodles", "beef", "vegetables", "soy sauce", "sesame oil"],
+    "tags": ["omnivore", "contains_soy"],
+    "calories": 310
+  },
+  "tonkatsu": {
+    "ingredients": ["pork cutlet", "flour", "eggs", "breadcrumbs", "tonkatsu sauce"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_soy"],
+    "calories": 450
+  },
+  "okonomiyaki": {
+    "ingredients": ["flour", "cabbage", "eggs", "pork", "okonomiyaki sauce"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs"],
+    "calories": 330
+  },
+  "tempura": {
+    "ingredients": ["shrimp", "vegetables", "flour", "egg", "ice water"],
+    "tags": ["pescatarian", "contains_gluten", "contains_eggs", "contains_shellfish"],
+    "calories": 290
+  },
+  "udon_noodles": {
+    "ingredients": ["udon noodles", "broth", "fish cake", "green onions", "tempura"],
+    "tags": ["pescatarian", "contains_gluten", "contains_fish"],
+    "calories": 350
+  },
+  "onigiri": {
+    "ingredients": ["rice", "seaweed", "salmon", "umeboshi", "sesame seeds"],
+    "tags": ["pescatarian", "contains_fish"],
+    "calories": 210
+  },
+  "mochi": {
+    "ingredients": ["glutinous rice flour", "sugar", "water", "filling"],
+    "tags": ["vegetarian"],
+    "calories": 150
+  },
+  "churros_con_chocolate": {
+    "ingredients": ["churros", "chocolate sauce", "sugar", "cinnamon"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 380
+  },
+  "chili_con_carne": {
+    "ingredients": ["ground beef", "beans", "tomatoes", "chili powder", "onions"],
+    "tags": ["omnivore"],
+    "calories": 340
+  },
+  "cornbread": {
+    "ingredients": ["cornmeal", "flour", "milk", "eggs", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 260
+  },
+  "jambalaya": {
+    "ingredients": ["rice", "chicken", "sausage", "shrimp", "vegetables"],
+    "tags": ["pescatarian"],
+    "calories": 380
+  },
+  "gumbo": {
+    "ingredients": ["okra", "chicken", "sausage", "shrimp", "roux"],
+    "tags": ["pescatarian"],
+    "calories": 310
+  },
+  "key_lime_pie": {
+    "ingredients": ["key lime juice", "condensed milk", "eggs", "graham cracker crust"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 330
+  },
+  "peach_cobbler": {
+    "ingredients": ["peaches", "flour", "sugar", "butter", "cinnamon"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 280
+  },
+  "banana_bread": {
+    "ingredients": ["bananas", "flour", "sugar", "eggs", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 290
+  },
+  "pumpkin_pie": {
+    "ingredients": ["pumpkin puree", "eggs", "sugar", "spices", "pie crust"],
+    "tags": ["vegetarian", "contains_gluten", "contains_eggs"],
+    "calories": 270
+  },
+  "blini": {
+    "ingredients": ["buckwheat flour", "yeast", "milk", "eggs", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 230
+  },
+  "plov": {
+    "ingredients": ["rice", "lamb", "carrots", "onions", "garlic"],
+    "tags": ["omnivore"],
+    "calories": 420
+  },
+  "khachapuri": {
+    "ingredients": ["dough", "cheese", "eggs", "butter"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 390
+  },
+  "dolma": {
+    "ingredients": ["grape leaves", "rice", "ground meat", "herbs", "lemon"],
+    "tags": ["omnivore"],
+    "calories": 210
+  },
+  "shakshuka": {
+    "ingredients": ["eggs", "tomatoes", "bell peppers", "onions", "spices"],
+    "tags": ["vegetarian", "contains_eggs"],
+    "calories": 250
+  },
+  "couscous": {
+    "ingredients": ["couscous", "vegetables", "chicken", "chickpeas", "broth"],
+    "tags": ["omnivore", "contains_gluten"],
+    "calories": 290
+  },
+  "tagine": {
+    "ingredients": ["lamb", "apricots", "almonds", "spices", "vegetables"],
+    "tags": ["omnivore", "contains_nuts"],
+    "calories": 360
+  },
+  "baba_ganoush": {
+    "ingredients": ["eggplant", "tahini", "lemon juice", "garlic", "olive oil"],
+    "tags": ["vegan", "contains_nuts"],
+    "calories": 160
+  },
+  "fattoush": {
+    "ingredients": ["lettuce", "cucumber", "tomatoes", "pita chips", "sumac"],
+    "tags": ["vegan", "contains_gluten"],
+    "calories": 120
+  },
+  "kebab": {
+    "ingredients": ["marinated meat", "onions", "bell peppers", "yogurt sauce"],
+    "tags": ["omnivore", "contains_dairy"],
+    "calories": 280
+  },
+  "baklava_ice_cream": {
+    "ingredients": ["ice cream", "phyllo dough pieces", "honey", "nuts", "cinnamon"],
+    "tags": ["vegetarian", "contains_dairy", "contains_gluten", "contains_nuts"],
+    "calories": 350
+  }
+}

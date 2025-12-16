@@ -1,0 +1,90 @@
+{
+  "user_profiles": [
+    {
+      "id": "user_1",
+      "name": "Без ограничений",
+      "description": "Пользователь без диетических ограничений и аллергий",
+      "dietary_preference": "omnivore",
+      "allergies": [],
+      "allowed_tags": ["omnivore", "vegetarian", "vegan", "pescatarian"]
+    },
+    {
+      "id": "user_2",
+      "name": "Вегетарианец",
+      "description": "Не ест мясо и рыбу",
+      "dietary_preference": "vegetarian",
+      "allergies": [],
+      "allowed_tags": ["vegetarian", "vegan"]
+    },
+    {
+      "id": "user_3",
+      "name": "Веган",
+      "description": "Не ест продукты животного происхождения",
+      "dietary_preference": "vegan",
+      "allergies": [],
+      "allowed_tags": ["vegan"]
+    },
+    {
+      "id": "user_4",
+      "name": "Аллергия на глютен",
+      "description": "Не переносит глютен, но нет диетических ограничений",
+      "dietary_preference": "omnivore",
+      "allergies": ["contains_gluten"],
+      "allowed_tags": ["omnivore", "vegetarian", "vegan", "pescatarian"],
+      "forbidden_tags": ["contains_gluten"]
+    },
+    {
+      "id": "user_5",
+      "name": "Аллергия на молочные продукты",
+      "description": "Не переносит лактозу",
+      "dietary_preference": "omnivore",
+      "allergies": ["contains_dairy"],
+      "allowed_tags": ["omnivore", "vegetarian", "vegan", "pescatarian"],
+      "forbidden_tags": ["contains_dairy"]
+    },
+    {
+      "id": "user_6",
+      "name": "Вегетарианец + аллергия на глютен",
+      "description": "Вегетарианец с непереносимостью глютена",
+      "dietary_preference": "vegetarian",
+      "allergies": ["contains_gluten"],
+      "allowed_tags": ["vegetarian", "vegan"],
+      "forbidden_tags": ["contains_gluten"]
+    },
+    {
+      "id": "user_7",
+      "name": "Веган + множественные аллергии",
+      "description": "Веган с аллергией на орехи и сою",
+      "dietary_preference": "vegan",
+      "allergies": ["contains_nuts", "contains_soy"],
+      "allowed_tags": ["vegan"],
+      "forbidden_tags": ["contains_nuts", "contains_soy"]
+    },
+    {
+      "id": "user_8",
+      "name": "Пескетарианец",
+      "description": "Ест рыбу, но не мясо",
+      "dietary_preference": "pescatarian",
+      "allergies": [],
+      "allowed_tags": ["pescatarian", "vegetarian", "vegan"]
+    },
+    {
+      "id": "user_9",
+      "name": "Строгие ограничения",
+      "description": "Веган с аллергией на глютен, орехи и сою",
+      "dietary_preference": "vegan",
+      "allergies": ["contains_gluten", "contains_nuts", "contains_soy"],
+      "allowed_tags": ["vegan"],
+      "forbidden_tags": ["contains_gluten", "contains_nuts", "contains_soy"]
+    },
+    {
+      "id": "user_10",
+      "name": "Вегетарианец + яичная аллергия",
+      "description": "Вегетарианец с аллергией на яйца",
+      "dietary_preference": "vegetarian",
+      "allergies": ["contains_eggs"],
+      "allowed_tags": ["vegetarian", "vegan"],
+      "forbidden_tags": ["contains_eggs"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "pizza_margherita": {
+    "ingredients": ["tomato", "mozzarella", "basil", "olive_oil", "flour", "yeast"],
+    "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+    "calories": 250
+  },
+  "caprese_salad": {
+    "ingredients": ["tomato", "mozzarella", "basil", "olive_oil"],
+    "tags": ["vegetarian", "contains_dairy"],
+    "calories": 180
+  },
+  "pasta_carbonara": {
+    "ingredients": ["pasta", "eggs", "bacon", "parmesan", "black_pepper"],
+    "tags": ["omnivore", "contains_gluten", "contains_eggs", "contains_dairy"],
+    "calories": 320
+  },
+  "caesar_salad": {
+    "ingredients": ["lettuce", "chicken", "croutons", "parmesan", "caesar_dressing"],
+    "tags": ["omnivore", "contains_gluten", "contains_dairy", "contains_eggs"],
+    "calories": 220
+  },
+  "vegetable_stir_fry": {
+    "ingredients": ["broccoli", "carrot", "bell_pepper", "soy_sauce", "ginger", "garlic"],
+    "tags": ["vegan", "contains_soy"],
+    "calories": 150
+  },
+  "grilled_salmon": {
+    "ingredients": ["salmon", "lemon", "olive_oil", "herbs"],
+    "tags": ["pescatarian", "contains_fish"],
+    "calories": 280
+  },
+  "nut_butter_sandwich": {
+    "ingredients": ["bread", "peanut_butter", "jam"],
+    "tags": ["vegetarian", "contains_gluten", "contains_nuts"],
+    "calories": 350
+  }
+}
+

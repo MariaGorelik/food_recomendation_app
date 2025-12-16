@@ -1,0 +1,129 @@
+{
+  "test_dishes": [
+    {
+      "name": "apple_pie",
+      "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+      "calories": 300
+    },
+    {
+      "name": "baby_back_ribs",
+      "tags": ["omnivore"],
+      "calories": 450
+    },
+    {
+      "name": "baklava",
+      "tags": ["vegetarian", "contains_gluten", "contains_nuts", "contains_dairy"],
+      "calories": 350
+    },
+    {
+      "name": "beef_tartare",
+      "tags": ["omnivore", "contains_eggs"],
+      "calories": 320
+    },
+    {
+      "name": "beet_salad",
+      "tags": ["vegetarian", "contains_dairy", "contains_nuts"],
+      "calories": 220
+    },
+    {
+      "name": "bibimbap",
+      "tags": ["omnivore", "contains_eggs"],
+      "calories": 380
+    },
+    {
+      "name": "caesar_salad",
+      "tags": ["vegetarian", "contains_gluten", "contains_dairy", "contains_eggs"],
+      "calories": 250
+    },
+    {
+      "name": "caprese_salad",
+      "tags": ["vegetarian", "contains_dairy"],
+      "calories": 200
+    },
+    {
+      "name": "ceviche",
+      "tags": ["pescatarian", "contains_fish"],
+      "calories": 190
+    },
+    {
+      "name": "chicken_curry",
+      "tags": ["omnivore"],
+      "calories": 360
+    },
+    {
+      "name": "edamame",
+      "tags": ["vegan", "contains_soy"],
+      "calories": 120
+    },
+    {
+      "name": "falafel",
+      "tags": ["vegan"],
+      "calories": 210
+    },
+    {
+      "name": "french_fries",
+      "tags": ["vegan"],
+      "calories": 320
+    },
+    {
+      "name": "gnocchi",
+      "tags": ["vegetarian", "contains_gluten", "contains_eggs"],
+      "calories": 230
+    },
+    {
+      "name": "greek_salad",
+      "tags": ["vegetarian", "contains_dairy"],
+      "calories": 210
+    },
+    {
+      "name": "guacamole",
+      "tags": ["vegan"],
+      "calories": 160
+    },
+    {
+      "name": "hamburger",
+      "tags": ["omnivore", "contains_gluten", "contains_dairy"],
+      "calories": 520
+    },
+    {
+      "name": "hummus",
+      "tags": ["vegan", "contains_nuts"],
+      "calories": 170
+    },
+    {
+      "name": "pad_thai",
+      "tags": ["pescatarian", "contains_soy", "contains_shellfish", "contains_nuts"],
+      "calories": 370
+    },
+    {
+      "name": "pizza",
+      "tags": ["vegetarian", "contains_gluten", "contains_dairy"],
+      "calories": 320
+    },
+    {
+      "name": "ratatouille",
+      "tags": ["vegan"],
+      "calories": 150
+    },
+    {
+      "name": "sashimi",
+      "tags": ["pescatarian", "contains_fish", "contains_soy"],
+      "calories": 230
+    },
+    {
+      "name": "steak",
+      "tags": ["omnivore", "contains_dairy"],
+      "calories": 410
+    },
+    {
+      "name": "sushi",
+      "tags": ["pescatarian", "contains_fish", "contains_soy"],
+      "calories": 280
+    },
+    {
+      "name": "waffles",
+      "tags": ["vegetarian", "contains_gluten", "contains_eggs", "contains_dairy"],
+      "calories": 320
+    }
+  ]
+}
